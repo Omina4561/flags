@@ -1,0 +1,19 @@
+.card{
+    width: 264px;
+    height: 250px;
+    background-color: #2B3844;
+    border-radius: 5px;
+    margin-bottom: 80px
+}
+
+.card img{
+    width: 100%;
+}
+
+.card-text{
+    color: white;
+    text-align: center;
+    font-size: 18px;
+    font-weight: 800;
+    margin-top: 25px;
+}

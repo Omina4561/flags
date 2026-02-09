@@ -1,0 +1,70 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito+Sans:ital,opsz,wght@0,6..12,200..1000;1,6..12,200..1000&display=swap');
+
+body{
+    background-color: #202C36;
+    font-family: Nunito Sans;
+}
+
+.search{
+    width: 480px;
+    height: 56px;
+    background-color: #2B3844;
+    border: none;
+    border-radius: 5px;
+    padding-left: 60px;
+    margin-top: 50px;
+    color: white;
+    font-size: 14px;
+    font-weight: 400;
+    background-image: url(./img/search.svg);
+    background-repeat: no-repeat;
+    background-position: 20px;
+}
+
+.search:focus{
+    outline: none;
+}
+
+.search::placeholder{
+    color: white;
+}
+
+.card-parent{
+    display: flex;
+    justify-content: space-between;
+    gap: 40px;
+    flex-wrap: wrap;
+    margin-top: 50px;
+}
+
+
+@media screen and (max-width: 900px) {
+
+    .container{
+        max-width: 750px;
+    }
+ 
+    .search{
+        width: 100%;
+        height: 90px;
+        font-size: 20px;
+
+    }
+}
+
+@media screen and (max-width: 600px) {
+    .container{
+        max-width: 375px;    
+    }
+
+    .card-parent{
+        justify-content: center;
+    }
+
+    .search{
+        height: 50px;
+        font-size: 14px;
+    }
+        
+}
+
