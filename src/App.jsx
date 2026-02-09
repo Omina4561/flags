@@ -1,6 +1,6 @@
 import './App.css'
 import Card from './Components/card'
-import Header from './components/header'
+import Header from './components/Header'
 import img1 from './img/img1.svg'
 import img2 from './img/img2.svg'
 import img3 from './img/img3.svg'
